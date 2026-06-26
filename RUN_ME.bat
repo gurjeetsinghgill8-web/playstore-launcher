@@ -42,6 +42,6 @@ echo 📱 Kuch seconds mein browser mein khul jayegi
 echo ============================================
 echo.
 echo ⏳ Loading...
-streamlit run app.py
+python -m streamlit run app.py
 
 pause
